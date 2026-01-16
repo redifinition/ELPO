@@ -1,0 +1,69 @@
+# ================= Python =================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ================= Python virtual env =================
+.env
+.venv
+venv/
+ENV/
+env/
+
+# ================= Jupyter =================
+.ipynb_checkpoints/
+
+# ================= OS / Editor =================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ================= Build / Packaging =================
+build/
+dist/
+*.egg-info/
+
+# ================= Logs =================
+*.log
+logs/
+tensorboard_log/
+wandb/
+runs/
+
+# ================= Checkpoints / Outputs =================
+checkpoints/
+ckpt/
+outputs/
+output/
+rollout/
+validation/
+tensorboard/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# ================= Data =================
+data/
+datasets/
+*.parquet
+*.jsonl
+*.csv
+*.tsv
+
+# ================= Temporary =================
+tmp/
+temp/
+
+# ================= Hydra / OmegaConf =================
+.multirun/
+hydra/
+outputs/
+
+# ================= Misc =================
+*.bak
+*.tmp
